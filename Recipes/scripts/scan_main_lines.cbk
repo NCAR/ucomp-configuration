@@ -28,9 +28,9 @@ dark_01wave_1beam_16sums_18rep_BOTH.rcp
 
 setupFlat.rcp
 789_FW.rcp
-789_11wave_0.01step_2beam_16sums_2rep_BOTH.rcp       
+789_11wave_0.01step_2beam_16sums_3rep_BOTH.rcp       
 637_FW.rcp
-637_09wave_0.01step_2beam_16sums_3rep_BOTH.rcp      
+637_09wave_0.01step_2beam_16sums_4rep_BOTH.rcp      
 
 setupObserving.rcp
 637_07wave_0.02step_2beam_16sums_4rep_BOTH.rcp     
@@ -40,9 +40,9 @@ setupObserving.rcp
 789_05wave_0.01step_2beam_16sums_3rep_BOTH.rcp     
 
 setupFlat.rcp
-789_11wave_0.01step_2beam_16sums_2rep_BOTH.rcp     
+789_11wave_0.01step_2beam_16sums_3rep_BOTH.rcp     
 637_FW.rcp
-637_09wave_0.01step_2beam_16sums_3rep_BOTH.rcp    
+637_09wave_0.01step_2beam_16sums_4rep_BOTH.rcp    
 
 setupDark.rcp
 dark_01wave_1beam_16sums_18rep_BOTH.rcp
