@@ -2,6 +2,10 @@
  ------ > scripts/synoptic_flat.cbk
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -192,6 +196,10 @@
 ------------------> data	tcam	blue	1079.980	16
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -695,6 +703,10 @@
  ------ > scripts/synoptic_flat.cbk
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -885,6 +897,10 @@
 ------------------> data	tcam	blue	1079.980	16
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -908,6 +924,10 @@
  ------ > scripts/density.cbk
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -1159,6 +1179,10 @@
 ------------------> data	tcam	both	1074.880	16
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -2200,6 +2224,10 @@
  ------ > scripts/density.cbk
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -2451,6 +2479,10 @@
 ------------------> data	tcam	both	1074.880	16
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -2519,6 +2551,10 @@
  ------ > scripts/pol_calibrate.cbk
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_10rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -2794,6 +2830,10 @@
  ------ > scripts/synoptic_flat.cbk
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -2984,6 +3024,10 @@
 ------------------> data	tcam	blue	1079.980	16
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -3487,6 +3531,10 @@
  ------ > scripts/synoptic_flat.cbk
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -3677,6 +3725,10 @@
 ------------------> data	tcam	blue	1079.980	16
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -4180,6 +4232,10 @@
  ------ > scripts/synoptic_flat.cbk
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -4370,6 +4426,10 @@
 ------------------> data	tcam	blue	1079.980	16
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -4873,6 +4933,10 @@
  ------ > scripts/synoptic_flat.cbk
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -5063,6 +5127,10 @@
 ------------------> data	tcam	blue	1079.980	16
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -5566,6 +5634,10 @@
  ------ > scripts/synoptic_flat.cbk
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
@@ -5756,6 +5828,10 @@
 ------------------> data	tcam	blue	1079.980	16
  ------------ > scripts/setupDark.rcp
 ------------------> shut	in
+------------------> diffuser	out
+------------------> cover	out
+------------------> occ	out
+------------------> calib	out
  ------------ > scripts/dark_01wave_1beam_16sums_18rep_BOTH.rcp
 ------------------> shut	in
 ------------------> data	rcam	both	656.28	16
