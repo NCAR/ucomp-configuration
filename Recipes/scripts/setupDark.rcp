@@ -3,4 +3,7 @@ AUTHOR Berkey
 DESCRIPTION Setups the beam train Darks
 
 SHUT	IN
-
+DIFFUSER  OUT
+COVER OUT
+OCC		OUT
+CALIB	OUT
