@@ -1,82 +1,7 @@
 &#x1F4D7;  = data  
 &#x1F4D8;  = flat  
 &#x1F4D9;  = dark  
-&#x1F4D5;  = calib<details><summary>p.menu</summary><blockquote><pre><details><summary>checkout.cbk</summary><blockquote><pre><details><summary>setupObserving.rcp</summary><blockquote><pre>shut	in
- &#xE0020;cover	out
- &#xE0020;calib	out
- &#xE0020;occ	in
- &#xE0020;diffuser	out
- &#xE0020;shut	out
- &#xE0020;
-Integration:0.00 minutes.  Hardware:1.00 minutes. total:1.00 minutes
-Darks:  
-Flats:  
-Data:   
-Calibs: 
-Wavelengths used: 
-</pre></blockquote></details><details><summary>setupFlat.rcp</summary><blockquote><pre>diffuser	in
- &#xE0020;cover	out
- &#xE0020;occ	out
- &#xE0020;shut	out
- &#xE0020;calib	out
- &#xE0020;
-Integration:0.00 minutes.  Hardware:0.33 minutes. total:0.33 minutes
-Darks:  
-Flats:  
-Data:   
-Calibs: 
-Wavelengths used: 
-</pre></blockquote></details><details><summary>setupObserving.rcp</summary><blockquote><pre>shut	in
- &#xE0020;cover	out
- &#xE0020;calib	out
- &#xE0020;occ	in
- &#xE0020;diffuser	out
- &#xE0020;shut	out
- &#xE0020;
-Integration:0.00 minutes.  Hardware:0.33 minutes. total:0.33 minutes
-Darks:  
-Flats:  
-Data:   
-Calibs: 
-Wavelengths used: 
-</pre></blockquote></details><details><summary>setupFlat.rcp</summary><blockquote><pre>diffuser	in
- &#xE0020;cover	out
- &#xE0020;occ	out
- &#xE0020;shut	out
- &#xE0020;calib	out
- &#xE0020;
-Integration:0.00 minutes.  Hardware:0.33 minutes. total:0.33 minutes
-Darks:  
-Flats:  
-Data:   
-Calibs: 
-Wavelengths used: 
-</pre></blockquote></details><details><summary>setupObserving.rcp</summary><blockquote><pre>shut	in
- &#xE0020;cover	out
- &#xE0020;calib	out
- &#xE0020;occ	in
- &#xE0020;diffuser	out
- &#xE0020;shut	out
- &#xE0020;
-Integration:0.00 minutes.  Hardware:0.33 minutes. total:0.33 minutes
-Darks:  
-Flats:  
-Data:   
-Calibs: 
-Wavelengths used: 
-</pre></blockquote></details><details><summary>setupFlat.rcp</summary><blockquote><pre>diffuser	in
- &#xE0020;cover	out
- &#xE0020;occ	out
- &#xE0020;shut	out
- &#xE0020;calib	out
- &#xE0020;
-Integration:0.00 minutes.  Hardware:0.33 minutes. total:0.33 minutes
-Darks:  
-Flats:  
-Data:   
-Calibs: 
-Wavelengths used: 
-</pre></blockquote></details><details><summary>637_FW.rcp</summary><blockquote><pre>prefilterrange	637
+&#x1F4D5;  = calib<details><summary>p.menu</summary><blockquote><pre><details><summary>checkout.cbk</summary><blockquote><pre><details><summary>637_FW.rcp</summary><blockquote><pre>prefilterrange	637
  &#xE0020;
 Integration:0.00 minutes.  Hardware:0.42 minutes. total:0.42 minutes
 Darks:  
@@ -84,7 +9,18 @@ Flats:
 Data:   
 Calibs: 
 Wavelengths used: 
-</pre></blockquote></details><details><summary>706_FW.rcp</summary><blockquote><pre>prefilterrange	706
+</pre></blockquote></details><details><summary>637_01wave_2beam_16sums_2rep_BOTH.rcp</summary><blockquote><pre>data	rcam	both	637.40	16
+ &#xE0020;data	tcam	both	637.40	16
+ &#xE0020;data	rcam	both	637.40	16
+ &#xE0020;data	tcam	both	637.40	16
+ &#xE0020;
+Integration:0.42 minutes.  Hardware:0.00 minutes. total:0.42 minutes
+Darks:  
+Flats:  
+Data:   
+Calibs: 
+Wavelengths used: 
+</pre></blockquote></details><details><summary>789_FW.rcp</summary><blockquote><pre>prefilterrange	789
  &#xE0020;
 Integration:0.00 minutes.  Hardware:0.42 minutes. total:0.42 minutes
 Darks:  
@@ -92,25 +28,12 @@ Flats:
 Data:   
 Calibs: 
 Wavelengths used: 
-</pre></blockquote></details><details><summary>761_FW.rcp</summary><blockquote><pre>prefilterrange	761
+</pre></blockquote></details><details><summary>789_01wave_2beam_16sums_2rep_BOTH.rcp</summary><blockquote><pre>data	rcam	both	789.400	16
+ &#xE0020;data	tcam	both	789.400	16
+ &#xE0020;data	rcam	both	789.400	16
+ &#xE0020;data	tcam	both	789.400	16
  &#xE0020;
-Integration:0.00 minutes.  Hardware:0.42 minutes. total:0.42 minutes
-Darks:  
-Flats:  
-Data:   
-Calibs: 
-Wavelengths used: 
-</pre></blockquote></details><details><summary>802_FW.rcp</summary><blockquote><pre>prefilterrange	802
- &#xE0020;
-Integration:0.00 minutes.  Hardware:0.42 minutes. total:0.42 minutes
-Darks:  
-Flats:  
-Data:   
-Calibs: 
-Wavelengths used: 
-</pre></blockquote></details><details><summary>991_FW.rcp</summary><blockquote><pre>prefilterrange	991
- &#xE0020;
-Integration:0.00 minutes.  Hardware:0.42 minutes. total:0.42 minutes
+Integration:0.42 minutes.  Hardware:0.00 minutes. total:0.42 minutes
 Darks:  
 Flats:  
 Data:   
@@ -124,6 +47,17 @@ Flats:
 Data:   
 Calibs: 
 Wavelengths used: 
+</pre></blockquote></details><details><summary>1074_01wave_2beam_16sums_2rep_BOTH.rcp</summary><blockquote><pre>data	rcam	both	1074.700	16
+ &#xE0020;data	tcam	both	1074.700	16
+ &#xE0020;data	rcam	both	1074.700	16
+ &#xE0020;data	tcam	both	1074.700	16
+ &#xE0020;
+Integration:0.42 minutes.  Hardware:0.00 minutes. total:0.42 minutes
+Darks:  
+Flats:  
+Data:   
+Calibs: 
+Wavelengths used: 
 </pre></blockquote></details><details><summary>1079_FW.rcp</summary><blockquote><pre>prefilterrange	1079
  &#xE0020;
 Integration:0.00 minutes.  Hardware:0.42 minutes. total:0.42 minutes
@@ -132,8 +66,19 @@ Flats:
 Data:   
 Calibs: 
 Wavelengths used: 
+</pre></blockquote></details><details><summary>1079_01wave_2beam_16sums_2rep_BLUE.rcp</summary><blockquote><pre>data	rcam	blue	1079.800	16
+ &#xE0020;data	tcam	blue	1079.800	16
+ &#xE0020;data	rcam	blue	1079.800	16
+ &#xE0020;data	tcam	blue	1079.800	16
+ &#xE0020;
+Integration:0.42 minutes.  Hardware:0.00 minutes. total:0.42 minutes
+Darks:  
+Flats:  
+Data:   
+Calibs: 
+Wavelengths used: 
 </pre></blockquote></details>
-Integration:0.00 minutes.  Hardware:5.58 minutes. total:5.58 minutes
+Integration:1.68 minutes.  Hardware:1.67 minutes. total:3.35 minutes
 Darks:  
 Flats:  
 Data:   
