@@ -36789,3 +36789,6 @@ dark_01wave_1beam_16sums_18rep_BOTH
 637_FW
 637_01wave_2beam_16sums_2rep_BOTH
 789_FW
+789_01wave_2beam_16sums_2rep_BOTH
+1074_FW
+1074_01wave_2beam_16sums_2rep_BOTH
