@@ -1,1 +1,0 @@
-read_script: end-of-day.menu,end-of-day-darks.cbk, **end-of-day-darks.cbk** command not found.
