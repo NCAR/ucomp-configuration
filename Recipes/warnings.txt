@@ -1,5 +1,3 @@
-read_script: engineering_measure_distortion.menu,engineering_measure_distortion.cbk,637_01wave_2beam_16sums_16rep_both.rcp, **637_01wave_2beam_16sums_16rep_both.rcp** command not found.
-read_script: engineering_measure_distortion.menu,engineering_measure_distortion.cbk,637_01wave_2beam_16sums_16rep_both.rcp, **637_01wave_2beam_16sums_16rep_both.rcp** command not found.
 read_script: engineering_measure_distortion.menu,engineering_measure_distortion.cbk,706_01wave_2beam_16sums_16rep_both.rcp, **706_01wave_2beam_16sums_16rep_both.rcp** command not found.
 read_script: engineering_measure_distortion.menu,engineering_measure_distortion.cbk,706_01wave_2beam_16sums_16rep_both.rcp, **706_01wave_2beam_16sums_16rep_both.rcp** command not found.
 read_script: engineering_measure_distortion.menu,engineering_measure_distortion.cbk,789_01wave_2beam_16sums_16rep_both.rcp, **789_01wave_2beam_16sums_16rep_both.rcp** command not found.

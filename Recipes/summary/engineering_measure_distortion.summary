@@ -32,8 +32,74 @@
 ------------------> calib	out
  ------------ > scripts/637_FW.rcp
 ------------------> prefilterrange	637
+ ------------ > scripts/637_01wave_2beam_16sums_16rep_BOTH.rcp
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
  ------------ > scripts/670_FW.rcp
 ------------------> prefilterrange	670
+ ------------ > scripts/637_01wave_2beam_16sums_16rep_BOTH.rcp
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
+------------------> data	rcam	both	637.40	16
+------------------> data	tcam	both	637.40	16
  ------------ > scripts/706_FW.rcp
 ------------------> prefilterrange	706
  ------------ > scripts/761_FW.rcp
