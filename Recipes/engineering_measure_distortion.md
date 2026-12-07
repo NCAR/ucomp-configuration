@@ -119,6 +119,45 @@ Flats:
 Data:   
 Calibs: 
 Wavelengths used: 
+</pre></blockquote></details><details><summary>&#x1F4D8; [1074_01wave_2beam_16sums_16rep_BOTH.rcp](tuningplots/1074_01wave_2beam_16sums_16rep_BOTH.rcp.png)</summary><blockquote><pre>&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	rcam	both	1074.70	16
+ &#xE0020;&#x1F4D8; data	tcam	both	1074.70	16
+ &#xE0020;
+Integration:3.36 minutes.  Hardware:0.00 minutes. total:3.36 minutes
+Darks:  
+Flats:  1074_01wave_2beam_16sums_16rep_BOTH.rcp
+Data:   
+Calibs: 
+Wavelengths used: 1074.70
 </pre></blockquote></details><details><summary>1079_FW.rcp</summary><blockquote><pre>prefilterrange	1079
  &#xE0020;
 Integration:0.00 minutes.  Hardware:0.42 minutes. total:0.42 minutes
@@ -140,10 +179,10 @@ Data:
 Calibs: 
 Wavelengths used: 
 </pre></blockquote></details>
-Integration:1.05 minutes.  Hardware:7.08 minutes. total:8.13 minutes
+Integration:4.41 minutes.  Hardware:7.08 minutes. total:11.49 minutes
 Darks:  dark_01wave_1beam_16sums_10rep_BOTH.rcp
-Flats:  
+Flats:  1074_01wave_2beam_16sums_16rep_BOTH.rcp
 Data:   
 Calibs: 
-Wavelengths used: 
+Wavelengths used: 1074.70
 </pre></blockquote></details></pre></blockquote></details>
