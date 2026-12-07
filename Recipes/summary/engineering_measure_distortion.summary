@@ -106,6 +106,39 @@
 ------------------> prefilterrange	761
  ------------ > scripts/789_FW.rcp
 ------------------> prefilterrange	789
+ ------------ > scripts/789_01wave_2beam_16sums_16rep_BOTH.rcp
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
+------------------> data	rcam	both	789.40	16
+------------------> data	tcam	both	789.40	16
  ------------ > scripts/802_FW.rcp
 ------------------> prefilterrange	802
  ------------ > scripts/991_FW.rcp
