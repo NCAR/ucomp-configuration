@@ -43,6 +43,14 @@ Flats:
 Data:   
 Calibs: 
 Wavelengths used: 
+</pre></blockquote></details><details><summary>setup_distortion_in.rcp</summary><blockquote><pre>distortiongrid	in
+ &#xE0020;
+Integration:0.00 minutes.  Hardware:0.00 minutes. total:0.00 minutes
+Darks:  
+Flats:  
+Data:   
+Calibs: 
+Wavelengths used: 
 </pre></blockquote></details><details><summary>setupFlat.rcp</summary><blockquote><pre>diffuser	in
  &#xE0020;cover	out
  &#xE0020;occ	out
@@ -102,69 +110,6 @@ Flats:  637_01wave_2beam_16sums_16rep_BOTH.rcp
 Data:   
 Calibs: 
 Wavelengths used: 637.40
-</pre></blockquote></details><details><summary>670_FW.rcp</summary><blockquote><pre>prefilterrange	670
- &#xE0020;
-Integration:0.00 minutes.  Hardware:0.42 minutes. total:0.42 minutes
-Darks:  
-Flats:  
-Data:   
-Calibs: 
-Wavelengths used: 
-</pre></blockquote></details><details><summary>&#x1F4D8; [637_01wave_2beam_16sums_16rep_BOTH.rcp](tuningplots/637_01wave_2beam_16sums_16rep_BOTH.rcp.png)</summary><blockquote><pre>&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	rcam	both	637.40	16
- &#xE0020;&#x1F4D8; data	tcam	both	637.40	16
- &#xE0020;
-Integration:3.36 minutes.  Hardware:0.00 minutes. total:3.36 minutes
-Darks:  
-Flats:  637_01wave_2beam_16sums_16rep_BOTH.rcp
-Data:   
-Calibs: 
-Wavelengths used: 637.40
-</pre></blockquote></details><details><summary>706_FW.rcp</summary><blockquote><pre>prefilterrange	706
- &#xE0020;
-Integration:0.00 minutes.  Hardware:0.42 minutes. total:0.42 minutes
-Darks:  
-Flats:  
-Data:   
-Calibs: 
-Wavelengths used: 
-</pre></blockquote></details><details><summary>761_FW.rcp</summary><blockquote><pre>prefilterrange	761
- &#xE0020;
-Integration:0.00 minutes.  Hardware:0.42 minutes. total:0.42 minutes
-Darks:  
-Flats:  
-Data:   
-Calibs: 
-Wavelengths used: 
 </pre></blockquote></details><details><summary>789_FW.rcp</summary><blockquote><pre>prefilterrange	789
  &#xE0020;
 Integration:0.00 minutes.  Hardware:0.42 minutes. total:0.42 minutes
@@ -212,22 +157,6 @@ Flats:  789_01wave_2beam_16sums_16rep_BOTH.rcp
 Data:   
 Calibs: 
 Wavelengths used: 789.40
-</pre></blockquote></details><details><summary>802_FW.rcp</summary><blockquote><pre>prefilterrange	802
- &#xE0020;
-Integration:0.00 minutes.  Hardware:0.42 minutes. total:0.42 minutes
-Darks:  
-Flats:  
-Data:   
-Calibs: 
-Wavelengths used: 
-</pre></blockquote></details><details><summary>991_FW.rcp</summary><blockquote><pre>prefilterrange	991
- &#xE0020;
-Integration:0.00 minutes.  Hardware:0.42 minutes. total:0.42 minutes
-Darks:  
-Flats:  
-Data:   
-Calibs: 
-Wavelengths used: 
 </pre></blockquote></details><details><summary>1074_FW.rcp</summary><blockquote><pre>prefilterrange	1074
  &#xE0020;
 Integration:0.00 minutes.  Hardware:0.42 minutes. total:0.42 minutes
@@ -322,6 +251,14 @@ Flats:  1079_01wave_2beam_16sums_16rep_BOTH.rcp
 Data:   
 Calibs: 
 Wavelengths used: 1079.80
+</pre></blockquote></details><details><summary>setup_distortion_out.rcp</summary><blockquote><pre>distortiongrid	out
+ &#xE0020;
+Integration:0.00 minutes.  Hardware:0.00 minutes. total:0.00 minutes
+Darks:  
+Flats:  
+Data:   
+Calibs: 
+Wavelengths used: 
 </pre></blockquote></details><details><summary>setupDark.rcp</summary><blockquote><pre>shut	in
  &#xE0020;diffuser	out
  &#xE0020;cover	out
@@ -334,8 +271,26 @@ Flats:
 Data:   
 Calibs: 
 Wavelengths used: 
+</pre></blockquote></details><details><summary>&#x1F4D9; [dark_01wave_1beam_16sums_10rep_BOTH.rcp](tuningplots/dark_01wave_1beam_16sums_10rep_BOTH.rcp.png)</summary><blockquote><pre>shut	in
+ &#xE0020;&#x1F4D9; data	rcam	both	656.28	16
+ &#xE0020;&#x1F4D9; data	rcam	both	656.28	16
+ &#xE0020;&#x1F4D9; data	rcam	both	656.28	16
+ &#xE0020;&#x1F4D9; data	rcam	both	656.28	16
+ &#xE0020;&#x1F4D9; data	rcam	both	656.28	16
+ &#xE0020;&#x1F4D9; data	rcam	both	656.28	16
+ &#xE0020;&#x1F4D9; data	rcam	both	656.28	16
+ &#xE0020;&#x1F4D9; data	rcam	both	656.28	16
+ &#xE0020;&#x1F4D9; data	rcam	both	656.28	16
+ &#xE0020;&#x1F4D9; data	rcam	both	656.28	16
+ &#xE0020;
+Integration:1.05 minutes.  Hardware:0.00 minutes. total:1.05 minutes
+Darks:  dark_01wave_1beam_16sums_10rep_BOTH.rcp
+Flats:  
+Data:   
+Calibs: 
+Wavelengths used: 
 </pre></blockquote></details>
-Integration:17.84 minutes.  Hardware:7.08 minutes. total:24.92 minutes
+Integration:15.53 minutes.  Hardware:5.00 minutes. total:20.53 minutes
 Darks:  dark_01wave_1beam_16sums_10rep_BOTH.rcp
 Flats:  1074_01wave_2beam_16sums_16rep_BOTH.rcp, 1079_01wave_2beam_16sums_16rep_BOTH.rcp, 637_01wave_2beam_16sums_16rep_BOTH.rcp, 789_01wave_2beam_16sums_16rep_BOTH.rcp
 Data:   
