@@ -31,18 +31,6 @@ Flats:
 Data:   
 Calibs: 
 Wavelengths used: 
-</pre></blockquote></details><details><summary>setupFlat.rcp</summary><blockquote><pre>diffuser	in
- &#xE0020;cover	out
- &#xE0020;occ	out
- &#xE0020;shut	out
- &#xE0020;calib	out
- &#xE0020;
-Integration:0.00 minutes.  Hardware:0.67 minutes. total:0.67 minutes
-Darks:  
-Flats:  
-Data:   
-Calibs: 
-Wavelengths used: 
 </pre></blockquote></details><details><summary>setup_distortion_in.rcp</summary><blockquote><pre>distortiongrid	in
  &#xE0020;
 Integration:0.00 minutes.  Hardware:0.00 minutes. total:0.00 minutes
@@ -57,7 +45,7 @@ Wavelengths used:
  &#xE0020;shut	out
  &#xE0020;calib	out
  &#xE0020;
-Integration:0.00 minutes.  Hardware:1.00 minutes. total:1.00 minutes
+Integration:0.00 minutes.  Hardware:0.67 minutes. total:0.67 minutes
 Darks:  
 Flats:  
 Data:   
@@ -290,7 +278,7 @@ Data:
 Calibs: 
 Wavelengths used: 
 </pre></blockquote></details>
-Integration:15.53 minutes.  Hardware:5.00 minutes. total:20.53 minutes
+Integration:15.53 minutes.  Hardware:4.00 minutes. total:19.53 minutes
 Darks:  dark_01wave_1beam_16sums_10rep_BOTH.rcp
 Flats:  1074_01wave_2beam_16sums_16rep_BOTH.rcp, 1079_01wave_2beam_16sums_16rep_BOTH.rcp, 637_01wave_2beam_16sums_16rep_BOTH.rcp, 789_01wave_2beam_16sums_16rep_BOTH.rcp
 Data:   
