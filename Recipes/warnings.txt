@@ -1,1 +1,0 @@
-read_script: engineering_measure_lyot_red.menu,engineering_measure_lyot_red.cbk,1074_21_2beam_4sums_both.rcp, **1074_21_2beam_4sums_both.rcp** command not found.
